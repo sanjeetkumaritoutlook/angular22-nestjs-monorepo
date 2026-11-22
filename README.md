@@ -189,3 +189,5 @@ Markdown has become the common language between humans and AI agents - specs, pl
 Now you can keep the file as Markdown and still use your favorite Docs collaboration workflows. :)
 ## build ai agents end to end in vs code
 https://techcommunity.microsoft.com/blog/azuredevcommunityblog/build-ai-agents-end-to-end-in-vs-code/4418117
+
+![Tyrannosaurus_rex_s_Gus](ai_systems.gif)
